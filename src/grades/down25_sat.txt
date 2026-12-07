@@ -1,0 +1,1 @@
+colorchannelmixer=rr=0.75:gg=0.75:bb=0.75,eq=saturation=1.3

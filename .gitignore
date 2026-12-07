@@ -1,0 +1,13 @@
+__pycache__/
+*.pyc
+.venv/
+.env
+.env.*
+*.mp4
+*.mov
+*.wav
+*.mp3
+*.flac
+out/
+work/
+config.json

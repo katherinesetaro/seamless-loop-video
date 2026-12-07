@@ -1,0 +1,1 @@
+selectivecolor=greens=0.10 0 -0.15 0.40:yellows=0 0 0 0.10:correction_method=relative,eq=brightness=-0.05:contrast=1.06:gamma=0.82:saturation=1.22,colorbalance=rs=-0.04:gs=-0.02:bs=0.06:rm=0.06:gm=-0.04:bm=0.02:rh=0.08:gh=0.02:bh=-0.08,vignette=PI/4.5
